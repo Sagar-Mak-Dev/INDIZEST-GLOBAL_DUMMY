@@ -1,0 +1,6 @@
+{
+  "name": "IndiZest Global - Spice Export Landing Page",
+  "description": "Professional landing page for IndiZest Global, an Indian Spice Import & Export business featuring advanced UI/UX and product catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
