@@ -52,7 +52,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
           <p>&copy; {new Date().getFullYear()} IndiZest Global. All rights reserved.</p>
-          <p>Designed by <a href="https://pixelstack.essygrow.com/" target="_blank" rel="noreferrer" className="text-brand-yellow hover:text-white transition-colors">Pixel Stack</a>.</p>
+          <p>Designed by <a href="#" target="_blank" rel="noreferrer" className="text-brand-yellow hover:text-white transition-colors">Sagar Makwana</a>.</p>
         </div>
       </div>
     </footer>
